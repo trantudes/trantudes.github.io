@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g transform="rotate(135 16 16)">
+    <!-- nib -->
+    <path d="M16 31 L14.2 26 L17.8 26 Z" fill="#fff" stroke="#0b0b0c" stroke-width=".8" stroke-linejoin="round"/>
+    <!-- grip cone -->
+    <path d="M13.2 21 L18.8 21 L17.8 26 L14.2 26 Z" fill="#0b0b0c"/>
+    <!-- body -->
+    <rect x="13" y="1.5" width="6" height="20" rx="3" fill="#e5251b" stroke="#0b0b0c" stroke-width=".8"/>
+    <!-- side switch -->
+    <rect x="15.1" y="13" width="1.8" height="5" rx=".9" fill="#fff"/>
+    <!-- white bands -->
+    <rect x="13" y="19.4" width="6" height="1.2" fill="#fff"/>
+    <rect x="13.4" y="4.2" width="5.2" height=".9" fill="#fff"/>
+    <!-- highlight -->
+    <rect x="14" y="6" width=".9" height="12" rx=".45" fill="#fff" opacity=".55"/>
+  </g>
+</svg>
