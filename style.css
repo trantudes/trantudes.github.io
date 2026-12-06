@@ -81,7 +81,7 @@ main { padding: 0 var(--gap); }
 
 /* ---------- nav ---------- */
 .nav { position: fixed; z-index: 50; top: 12px; left: 12px; right: 12px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 8px 8px 20px; border-radius: 999px; transition: background .3s, backdrop-filter .3s, box-shadow .3s; }
-.nav.is-solid { background: rgb(17 17 19 / .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 var(--line-d) inset; }
+.nav.is-solid { background: rgb(17 17 19 / .94); box-shadow: 0 1px 0 var(--line-d) inset; }
 .nav__logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 17px; letter-spacing: -.02em; text-transform: uppercase; }
 .nav__logo b { color: var(--black); transition: color .3s; }
 .nav.is-solid .nav__logo b { color: var(--red); }
@@ -492,7 +492,7 @@ html.has-sheet { overflow: hidden; }
 }
 
 /* ---------- v3.1: section transitions (dome edge, covered hero) ---------- */
-.slide:not(.hero) { z-index: 1; --k: 0; --wh: calc(var(--k) * var(--dome, 14vh)); -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100 L0 70 C14 40 26 30 40 42 C54 54 64 22 78 18 C88 15 95 30 100 44 L100 100 Z'/%3E%3C/svg%3E"), linear-gradient(#000, #000); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100 L0 70 C14 40 26 30 40 42 C54 54 64 22 78 18 C88 15 95 30 100 44 L100 100 Z'/%3E%3C/svg%3E"), linear-gradient(#000, #000); -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-size: 100% calc(var(--wh) + 1px), 100% calc(100% - var(--wh)); mask-size: 100% calc(var(--wh) + 1px), 100% calc(100% - var(--wh)); -webkit-mask-position: 0 0, 0 100%; mask-position: 0 0, 0 100%; }
+.slide:not(.hero) { z-index: 1; }
 .projects, .marquee { position: relative; z-index: 1; }
 .stage { position: relative; }
 @media (min-width: 1024px) and (min-height: 700px) {
@@ -597,3 +597,9 @@ h2 .red { position: static; display: inline; }
 .hire__menu img, .hire__zalo { width: 28px; height: 28px; flex: none; }
 .hire__zalo { display: grid; place-items: center; border-radius: 8px; background: #0068ff; color: #fff; font: 800 8px/1 Inter Tight, sans-serif; font-style: normal; }
 @media (max-width: 639px) { .hire { display: none; } }
+
+/* v3.2 performance: dimming as an overlay (opacity only), layers for moving parts */
+.hero, .proj { --dim: 0; }
+.hero::after, .stack .proj::after { content: ""; position: absolute; inset: 0; z-index: 5; border-radius: inherit; background: #000; opacity: var(--dim); pointer-events: none; }
+.stack .proj { will-change: transform; }
+@media (min-width: 1024px) and (min-height: 700px) { .hero { will-change: transform; } }
