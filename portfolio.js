@@ -114,7 +114,7 @@
     a_bar: 'Kho thiết kế', a_h1: 'Kho', a_h2: 'thiết kế.', filter: 'Lọc theo nhóm',
     a_sub: '80 thiết kế, 2020 – 2026. Ấn phẩm HDHomes và TMR Media là bố cục của tôi; tài liệu bán hàng dự án dùng phối cảnh do chủ đầu tư cung cấp.',
     e_bar: 'Kinh nghiệm', e_h1: 'Quá trình', e_h2: 'làm việc.',
-    now_l: '07/2025 – 11/2026 · Xưởng ô tô', now_t: 'Digital marketing, quảng cáo bán hàng và thiết kế cho một xưởng ô tô: tối ưu ad creative theo dữ liệu hiệu quả, và dựng bài đăng theo cách người mua đọc ưu đãi.',
+    now_l: '07/2025 – 11/2026 · TIENDIU Auto', now_t: 'Digital marketing, quảng cáo bán hàng và thiết kế cho xưởng ô tô TIENDIU Auto: tối ưu ad creative theo dữ liệu hiệu quả, và dựng bài đăng theo cách người mua đọc ưu đãi.',
     e4r: 'Graphic designer · bất động sản', e4: 'Ấn phẩm truyền thông và hình ảnh sự kiện cho chủ đầu tư bất động sản.',
     e3r: 'Graphic designer · agency', e3: 'Ấn phẩm cho agency và khách hàng tại Singapore.',
     e5r: 'Video editor', e5: 'Dựng video và thiết kế thumbnail YouTube.', e2r: 'Graphic designer', e2: 'Ấn phẩm công ty và quảng cáo mạng xã hội.',
