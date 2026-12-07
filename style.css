@@ -303,7 +303,7 @@ html[lang="en"] .lang [data-l="en"], html[lang="vi"] .lang [data-l="vi"] { backg
 .exp__live { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .exp__live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--white); animation: pulse 2s infinite; }
 .exp__now p { margin-top: 12px; font-size: 18px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em; }
-.exp__cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: clamp(32px, 4vw, 56px); }
+.exp__cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: clamp(32px, 4vw, 56px); }
 .exp__cards li { position: relative; padding: 18px; border-radius: var(--r-md); background: var(--white); min-height: 250px; display: flex; flex-direction: column; transition: transform .35s var(--ease), box-shadow .35s; }
 .exp__cards li:hover { transform: translateY(-6px); box-shadow: 0 24px 40px -24px rgb(0 0 0 / .35); }
 .exp__cards h3 { margin-top: 22px; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: -.03em; line-height: 1.05; padding-bottom: 12px; border-bottom: 2px solid var(--red); }
@@ -603,3 +603,6 @@ h2 .red { position: static; display: inline; }
 .hero::after, .stack .proj::after { content: ""; position: absolute; inset: 0; z-index: 5; border-radius: inherit; background: #000; opacity: var(--dim); pointer-events: none; }
 .stack .proj { will-change: transform; }
 @media (min-width: 1024px) and (min-height: 700px) { .hero { will-change: transform; } }
+
+.panel--plain { background: linear-gradient(180deg, #c8140a, #5a0201); }
+.panel--plain::before { content: none; }

@@ -117,7 +117,7 @@
     now_l: '07/2025 – 11/2026 · Xưởng ô tô', now_t: 'Digital marketing, quảng cáo bán hàng và thiết kế cho một xưởng ô tô: tối ưu ad creative theo dữ liệu hiệu quả, và dựng bài đăng theo cách người mua đọc ưu đãi.',
     e4r: 'Graphic designer · bất động sản', e4: 'Ấn phẩm truyền thông và hình ảnh sự kiện cho chủ đầu tư bất động sản.',
     e3r: 'Graphic designer · agency', e3: 'Ấn phẩm cho agency và khách hàng tại Singapore.',
-    e2r: 'Graphic designer', e2: 'Ấn phẩm công ty và quảng cáo mạng xã hội.',
+    e5r: 'Video editor', e5: 'Dựng video và thiết kế thumbnail YouTube.', e2r: 'Graphic designer', e2: 'Ấn phẩm công ty và quảng cáo mạng xã hội.',
     e1r: 'Học vấn', e1: 'Cao đẳng nâng cao thiết kế đa phương tiện.',
     w_bar: 'Cách tôi làm việc', w_h: '2 nguyên tắc trong mọi dự án thiết kế', w_l1: 'Nguyên tắc 01', w_l2: 'Nguyên tắc 02',
     w1: 'Chính xác trước, đẹp sau.', w1a: 'Số liệu, tên, ngày và liên hệ khớp với brief.', w1b: 'Hình ảnh thật, có bản quyền, không watermark.', w1c: 'Chất lượng ảnh đủ cho khổ in và nếp gập.', w1d: 'Chữ đọc được ở kích thước thật: poster, backdrop hay điện thoại.',
