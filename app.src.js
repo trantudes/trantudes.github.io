@@ -428,7 +428,11 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: .12 });
     $$('[data-r], [data-count]').forEach(function (e) {
       if (e.closest('.hero') && !e.hasAttribute('data-count')) return;
-      if (e.hasAttribute('data-count')) e.textContent = '0';
+      if (e.hasAttribute('data-count')) {
+        e.textContent = '0';
+        /* hero figures are on screen at load: start them on a timer, not the observer */
+        if (e.closest('.hero')) { setTimeout(function () { count(e); }, 700); return; }
+      }
       io.observe(e);
     });
   } else { $$('[data-r]').forEach(function (e) { e.classList.add('in'); }); }
