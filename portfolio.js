@@ -171,7 +171,7 @@
       });
     });
     document.documentElement.lang = lang;
-    document.title = lang === 'vi' ? 'Trần Tú: thiết kế đồ họa bất động sản và sự kiện' : 'Tran Tu: graphic designer for real estate and events';
+    document.title = 'Tran Tu: Graphic Design';
     splitWords(); renderChips(); renderMasonry(false);
   }
 
