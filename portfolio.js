@@ -416,6 +416,7 @@
     var to = +e.getAttribute('data-count'), from = 0, t0 = null, dur = to > 999 ? 2000 : 1500;
     function step(t) { if (!t0) t0 = t; var p = Math.min((t - t0) / dur, 1), k = 1 - Math.pow(1 - p, 3); e.textContent = Math.round(from + (to - from) * k); if (p < 1) requestAnimationFrame(step); }
     requestAnimationFrame(step);
+    setTimeout(function () { e.textContent = to; }, dur + 150); /* rAF pauses in hidden tabs and screenshots: always land on the real figure */
   }
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) {
