@@ -125,6 +125,11 @@
     t_h: 'Công cụ', t_g1: 'Thiết kế', t_g2: 'Video & chuyển động', t_g3: 'Trợ lý AI', t_g4: 'Liên lạc',
     c_bar: 'Liên hệ', c_h1: 'Cùng làm', c_h2: 'chiến dịch', c_h3: 'tiếp theo.',
     c_sub: 'Ở Hà Nội, GMT+7. Làm việc từ xa.',
+    v_bar: 'Video ngắn', v_h1: 'Video', v_h2: 'ngắn.', n2: 'Video',
+    v_sub: 'Video quảng cáo và video dịch vụ dạng dọc tôi dựng cho TIENDIU Auto, xưởng ô tô ở Hà Nội: từ cảnh quay thô tại xưởng thành video có chữ cho Facebook, TikTok và Reels. Video chỉ tải khi bạn bấm phát.',
+    v7: 'Độ đèn & LED nội thất · quảng cáo 30s', v7_play: 'Phát: Độ đèn & LED nội thất',
+    v1: 'Nâng cấp nội thất VinFast VF2 · quảng cáo', v2: 'Ghế điện VinFast VF3 · quảng cáo', v3: 'Phục hồi sơn · trước / sau', v4: 'Dọn nội thất Mercedes', v5: 'Nâng cấp âm thanh Ford', v6: 'Dán phim cách nhiệt',
+    v1_play: 'Phát: Nâng cấp nội thất VinFast VF2', v2_play: 'Phát: Ghế điện VinFast VF3', v3_play: 'Phát: Phục hồi sơn trước / sau', v4_play: 'Phát: Dọn nội thất Mercedes', v5_play: 'Phát: Nâng cấp âm thanh Ford', v6_play: 'Phát: Dán phim cách nhiệt',
     cv_dl: 'Tải CV', copy: 'Chép email', f_tm: 'Tên, logo thương hiệu và biểu tượng công cụ thuộc về chủ sở hữu.', top: 'Lên đầu trang ↑'
   };
 
@@ -648,4 +653,22 @@
     });
   });
   requestAnimationFrame(function () { setTimeout(function () { document.documentElement.classList.add('is-loaded'); }, 80); });
+})();
+
+/* Short-form video: nothing is fetched until the visitor presses play. */
+(function () {
+  'use strict';
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-vid]');
+    if (!b) return;
+    var v = document.createElement('video');
+    v.className = 'vid__player';
+    v.src = b.getAttribute('data-vid');
+    v.controls = true; v.playsInline = true; v.preload = 'auto';
+    v.setAttribute('playsinline', '');
+    v.poster = b.querySelector('img').getAttribute('src');
+    b.replaceWith(v);
+    document.querySelectorAll('.vid__player').forEach(function (o) { if (o !== v) o.pause(); });
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  });
 })();
