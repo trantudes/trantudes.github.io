@@ -310,6 +310,8 @@ html[lang="en"] .lang [data-l="en"], html[lang="vi"] .lang [data-l="vi"] { backg
 .exp__role { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin-top: 12px; }
 .exp__cards p:not(.exp__role) { font-size: 14px; color: #55555c; margin-top: 6px; }
 .exp__date { margin-top: auto; padding-top: 18px; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); }
+.exp__date small { display: block; margin-top: 2px; font-size: 12px; font-weight: 500; color: #77777e; }
+.exp__live--still::before { animation: none; }
 
 /* ---------- process ---------- */
 .process { background: linear-gradient(160deg, #f0392e, var(--red) 40%, #c4180f); }
