@@ -342,6 +342,8 @@ html[lang="en"] .lang [data-l="en"], html[lang="vi"] .lang [data-l="vi"] { backg
 .tools li img { width: 24px; height: 24px; object-fit: contain; border-radius: 6px; }
 .tools li img.inv { filter: invert(1); }
 .tools li img.paper { background: #fff; padding: 2px; }
+.tools li.tools__more { background: transparent; border: 1px dashed rgb(255 255 255 / .45); }
+.tools__plus { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 6px; background: var(--white); color: var(--red); font-size: 17px; font-weight: 800; line-height: 1; }
 .tools__cc { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 6px; background: #fff; color: #000; font-size: 10px; font-weight: 800; }
 
 /* ---------- contact ---------- */
